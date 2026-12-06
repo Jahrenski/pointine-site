@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="pointine-logo-title">
+  <title id="pointine-logo-title">Pointine</title>
+  <defs>
+    <clipPath id="pointine-fabric"><circle cx="60" cy="64" r="41"/></clipPath>
+    <pattern id="pointine-aida" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0V8M0 8H8" stroke="#E4D8C4" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+  <!-- hoop clasp -->
+  <rect x="56" y="1" width="8" height="7" rx="2" fill="#6E4F33"/>
+  <rect x="50" y="5" width="20" height="12" rx="3" fill="#8A6440"/>
+  <!-- fabric with a subtle Aida grid -->
+  <circle cx="60" cy="64" r="41" fill="#FAF6EF"/>
+  <rect width="120" height="120" fill="url(#pointine-aida)" clip-path="url(#pointine-fabric)"/>
+  <!-- wooden hoop -->
+  <circle cx="60" cy="64" r="46" fill="none" stroke="#A97C50" stroke-width="9"/>
+  <circle cx="60" cy="64" r="41.5" fill="none" stroke="#8A6440" stroke-width="2"/>
+  <!-- one cross stitch: under leg, then over leg with a thread highlight -->
+  <path d="M42 46L78 82" stroke="#B5473A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M78 46L42 82" stroke="#9C3A2F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M74.5 50.5L46 79" stroke="#D97C6B" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+</svg>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign alts = site.pages | where: "ref", page.ref -%}
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/img/logo-mark.svg' | relative_url }}" type="image/svg+xml">
+  {%- if page.ref %}
+  {%- for alt in alts %}
+  <link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.url | absolute_url }}">
+  {%- endfor %}
+  {%- endif %}
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | append: lang | append: '/' | relative_url }}">
+      <img src="{{ '/assets/img/logo-mark.svg' | relative_url }}" alt="" width="40" height="40">
+      <span>Pointine</span>
+    </a>
+    <nav aria-label="{{ t.home }}">
+      <a href="{{ '/' | append: lang | append: '/privacy/' | relative_url }}"{% if page.ref == "privacy" %} aria-current="page"{% endif %}>{{ t.privacy }}</a>
+      <a href="{{ '/' | append: lang | append: '/terms/' | relative_url }}"{% if page.ref == "terms" %} aria-current="page"{% endif %}>{{ t.terms }}</a>
+    </nav>
+  </header>
+
+  <main class="content{% if page.ref == 'home' %} home{% else %} doc{% endif %}">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    {%- if page.ref %}
+    <ul class="lang-switch">
+      {%- for l in site.languages %}
+      {%- assign target = alts | where: "lang", l | first %}
+      {%- if target %}
+      <li><a href="{{ target.url | relative_url }}" lang="{{ l }}" hreflang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %}>{{ site.data.i18n[l].language_name }}</a></li>
+      {%- endif %}
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+    <p>{{ t.footer_by }} <strong>{{ site.developer }}</strong> · <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+    <p class="small">{{ t.footer_trademark }}</p>
+  </footer>
+</body>
+</html>

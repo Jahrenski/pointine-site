@@ -1,0 +1,25 @@
+# Pointine website: GitHub Pages (Jekyll). See README.md for publishing steps.
+title: Pointine
+description: "Cross-stitch chart tracker for Android. Every stitch counts."
+
+# Served from the public repo Jahrenski/pointine-site with the custom domain in CNAME
+# (same setup as courtcaptain.thequantumeraser.com).
+url: "https://pointine.thequantumeraser.com"
+baseurl: ""
+
+developer: "Quantum Eraser"
+contact_email: "support@thequantumeraser.com"
+privacy_email: "privacy@thequantumeraser.com"
+play_url: ""   # fill in once the Play listing is live
+
+# French first (Quebec, Bill 96).
+languages: [fr, en, es, de, pt-br, it]
+
+markdown: kramdown
+exclude: [README.md]
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
