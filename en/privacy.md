@@ -64,7 +64,7 @@ You can also complain to a privacy authority: the Commission d'accès à l'infor
 Your app data is protected by Android's app sandbox. Keep your backup files in a safe place, and use a screen lock on your device.
 
 ## 13. This website
-This website uses no cookies and no analytics. It is hosted by GitHub Pages; GitHub may log visitors' IP addresses for security purposes, under its own privacy statement.
+This website uses no cookies and no analytics. It is hosted by GitHub Pages and delivered through Cloudflare's network. Both may log visitors' IP addresses for security purposes, under their own privacy statements.
 
 ## 14. Changes
 If we change this policy, we will update this page and its date. If the change is significant, we will also let you know in the app.

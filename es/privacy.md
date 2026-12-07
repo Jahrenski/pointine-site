@@ -64,7 +64,7 @@ También puedes presentar una reclamación ante una autoridad de protección de 
 Los datos de la aplicación están protegidos por el aislamiento de aplicaciones de Android. Guarda tus copias de seguridad en un lugar seguro y usa un bloqueo de pantalla en tu dispositivo.
 
 ## 13. Este sitio web
-Este sitio no usa cookies ni herramientas de analítica. Está alojado en GitHub Pages; GitHub puede registrar la dirección IP de los visitantes por motivos de seguridad, según su propia declaración de privacidad.
+Este sitio no usa cookies ni herramientas de analítica. Está alojado en GitHub Pages y se distribuye a través de la red de Cloudflare. Ambos pueden registrar la dirección IP de los visitantes por motivos de seguridad, según sus propias declaraciones de privacidad.
 
 ## 14. Cambios
 Si modificamos esta política, actualizaremos esta página y su fecha. Si el cambio es importante, también te avisaremos en la aplicación.

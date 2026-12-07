@@ -64,7 +64,7 @@ Vous pouvez aussi porter plainte auprès d'une autorité de protection des rense
 Les données de l'application sont protégées par l'isolement des applications d'Android. Conservez vos fichiers de sauvegarde en lieu sûr et utilisez un verrouillage d'écran sur votre appareil.
 
 ## 13. Ce site Web
-Ce site n'utilise ni témoins (cookies) ni outil de statistiques. Il est hébergé par GitHub Pages; GitHub peut enregistrer l'adresse IP des visiteurs pour des raisons de sécurité, selon sa propre déclaration de confidentialité.
+Ce site n'utilise ni témoins (cookies) ni outil de statistiques. Il est hébergé par GitHub Pages et diffusé par le réseau de Cloudflare. Les deux peuvent enregistrer l'adresse IP des visiteurs pour des raisons de sécurité, selon leur propre déclaration de confidentialité.
 
 ## 14. Modifications
 Si nous modifions cette politique, nous mettrons à jour cette page et sa date. Si le changement est important, nous vous en informerons aussi dans l'application.
