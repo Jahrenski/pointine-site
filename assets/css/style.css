@@ -76,5 +76,5 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; lett
 
 .site-footer { max-width: 64rem; margin: 0 auto; padding: 1rem 1.25rem 2.5rem; text-align: center; color: var(--muted); font-size: 0.95rem; }
 .site-footer .small { font-size: 0.85rem; }
-.lang-switch { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1rem; }
+.lang-switch, .social-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1rem; }
 .lang-switch a[aria-current="true"] { font-weight: 700; text-decoration: none; color: var(--text); }

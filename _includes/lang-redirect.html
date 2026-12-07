@@ -12,6 +12,9 @@
   <title>{{ include.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="icon" href="{{ '/assets/img/logo-mark.svg' | relative_url }}" type="image/svg+xml">
+  {%- if site.pinterest_verify != "" %}
+  <meta name="p:domain_verify" content="{{ site.pinterest_verify }}">
+  {%- endif %}
   <script>
     (function () {
       var supported = {{ site.languages | jsonify }};

@@ -13,6 +13,22 @@ contact_email: "support@thequantumeraser.com"
 privacy_email: "privacy@thequantumeraser.com"
 play_url: ""   # fill in once the Play listing is live
 
+# Profiles shown in the footer: plain links, nothing is loaded from these sites.
+social:
+  - name: Instagram
+    url: "https://www.instagram.com/pointineapp/"
+  - name: TikTok
+    url: "https://www.tiktok.com/@pointineapp"
+  - name: YouTube
+    url: "https://www.youtube.com/@pointineapp"
+  - name: Pinterest
+    url: "https://www.pinterest.com/pointineapp/"
+  - name: Facebook
+    url: "https://www.facebook.com/profile.php?id=61597254453106"
+
+# Pinterest website claim: the content="..." value of the p:domain_verify tag.
+pinterest_verify: "7a91bc558c4912fbff7ee99476557e0a"
+
 # French first (Quebec, Bill 96).
 languages: [fr, en, es, de, pt-br, it]
 

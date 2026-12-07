@@ -5,6 +5,7 @@ fr:
   terms: "Conditions d'utilisation"
   footer_by: "Conçu avec soin au Québec par"
   footer_trademark: "DMC et les autres marques de fils appartiennent à leurs propriétaires respectifs. Pointine n'est affilié à aucune d'entre elles."
+  social_label: "Pointine sur les réseaux sociaux"
 en:
   language_name: "English"
   home: "Home"
@@ -12,6 +13,7 @@ en:
   terms: "Terms of use"
   footer_by: "Made with care in Quebec by"
   footer_trademark: "DMC and other thread brands are trademarks of their respective owners. Pointine is not affiliated with them."
+  social_label: "Pointine on social media"
 es:
   language_name: "Español"
   home: "Inicio"
@@ -19,6 +21,7 @@ es:
   terms: "Condiciones de uso"
   footer_by: "Hecho con cariño en Quebec por"
   footer_trademark: "DMC y las demás marcas de hilos pertenecen a sus respectivos propietarios. Pointine no está afiliado a ellas."
+  social_label: "Pointine en redes sociales"
 de:
   language_name: "Deutsch"
   home: "Start"
@@ -26,6 +29,7 @@ de:
   terms: "Nutzungsbedingungen"
   footer_by: "Mit Liebe in Québec gemacht von"
   footer_trademark: "DMC und andere Garnmarken sind Marken ihrer jeweiligen Inhaber. Pointine ist mit ihnen nicht verbunden."
+  social_label: "Pointine in sozialen Medien"
 pt-br:
   language_name: "Português (Brasil)"
   home: "Início"
@@ -33,6 +37,7 @@ pt-br:
   terms: "Termos de uso"
   footer_by: "Feito com carinho em Quebec por"
   footer_trademark: "DMC e outras marcas de linhas pertencem aos seus respectivos donos. O Pointine não tem vínculo com elas."
+  social_label: "Pointine nas redes sociais"
 it:
   language_name: "Italiano"
   home: "Home"
@@ -40,3 +45,4 @@ it:
   terms: "Condizioni d'uso"
   footer_by: "Fatto con cura in Québec da"
   footer_trademark: "DMC e gli altri marchi di filati appartengono ai rispettivi proprietari. Pointine non è affiliato a essi."
+  social_label: "Pointine sui social"
