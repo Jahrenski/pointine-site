@@ -7,10 +7,10 @@ permalink: /pt-br/terms/
 ---
 # Termos de uso
 
-Última atualização: 4 de dezembro de 2026
+Última atualização: 6 de dezembro de 2026
 {: .updated}
 
-Estes termos se aplicam ao app Pointine, publicado por Quantum Eraser (Quebec, Canadá). Ao usar o Pointine, você concorda com eles. Eles estão disponíveis em vários idiomas; em caso de divergência, prevalece a versão em francês, sem prejuízo dos seus direitos como consumidor.
+Estes termos se aplicam ao app Pointine, publicado pelo Studio Quantum Eraser (NEQ 2265930588, Quebec, Canadá). Ao usar o Pointine, você concorda com eles. Eles estão disponíveis em vários idiomas; em caso de divergência, prevalece a versão em francês, sem prejuízo dos seus direitos como consumidor.
 
 ## 1. Sua licença
 Concedemos a você uma licença pessoal, não exclusiva e intransferível para usar o Pointine nos dispositivos que você possui ou controla, para uso pessoal e não comercial.

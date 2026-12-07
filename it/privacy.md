@@ -7,14 +7,14 @@ permalink: /it/privacy/
 ---
 # Informativa sulla privacy
 
-Ultimo aggiornamento: 4 dicembre 2026
+Ultimo aggiornamento: 6 dicembre 2026
 {: .updated}
 
 **In breve:** Pointine funziona sul tuo dispositivo. I tuoi schemi, i tuoi progressi, le tue foto e le tue note restano sul tuo telefono o tablet. Niente account, niente pubblicità, niente analisi, niente tracciamento. Non vendiamo né condividiamo dati personali.
 {: .summary}
 
 ## 1. Chi siamo
-Pointine è pubblicata da Quantum Eraser, uno studio indipendente con sede in Québec, Canada ("noi"), titolare del trattamento. Puoi contattare la persona incaricata della protezione dei dati personali presso Quantum Eraser all'indirizzo [privacy@thequantumeraser.com](mailto:privacy@thequantumeraser.com).
+Pointine è pubblicata da Studio Quantum Eraser (numero d'impresa del Québec, NEQ 2265930588), un'impresa indipendente con sede in Québec, Canada ("noi"), titolare del trattamento. Puoi contattare la persona incaricata della protezione dei dati personali presso Studio Quantum Eraser all'indirizzo [privacy@thequantumeraser.com](mailto:privacy@thequantumeraser.com).
 
 ## 2. Cosa resta sul tuo dispositivo
 Tutto ciò che crei o importi in Pointine viene salvato esclusivamente nella memoria privata dell'app, sul tuo dispositivo:
@@ -70,5 +70,5 @@ Questo sito non usa cookie né strumenti di analisi. È ospitato su GitHub Pages
 Se modifichiamo questa informativa, aggiorneremo questa pagina e la sua data. Se la modifica è importante, ti avviseremo anche nell'app.
 
 ## 15. Contatti
-Quantum Eraser — Québec, Canada<br>
+Studio Quantum Eraser (NEQ 2265930588) — Québec, Canada<br>
 [privacy@thequantumeraser.com](mailto:privacy@thequantumeraser.com)

@@ -7,10 +7,10 @@ permalink: /fr/terms/
 ---
 # Conditions d'utilisation
 
-Dernière mise à jour : 4 décembre 2026
+Dernière mise à jour : 6 décembre 2026
 {: .updated}
 
-Les présentes conditions s'appliquent à l'application Pointine, publiée par Quantum Eraser (Québec, Canada). En utilisant Pointine, vous les acceptez. Elles sont offertes en plusieurs langues; en cas de divergence, la version française prévaut.
+Les présentes conditions s'appliquent à l'application Pointine, publiée par Studio Quantum Eraser (NEQ 2265930588, Québec, Canada). En utilisant Pointine, vous les acceptez. Elles sont offertes en plusieurs langues; en cas de divergence, la version française prévaut.
 
 ## 1. Votre licence
 Nous vous accordons une licence personnelle, non exclusive et non transférable pour utiliser Pointine sur les appareils que vous possédez ou contrôlez, pour votre usage personnel et non commercial.
