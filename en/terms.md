@@ -7,10 +7,10 @@ permalink: /en/terms/
 ---
 # Terms of Use
 
-Last updated: December 6, 2026
+Last updated: December 8, 2026
 {: .updated}
 
-These terms apply to the Pointine app, published by Studio Quantum Eraser (NEQ 2265930588, Quebec, Canada). By using Pointine, you agree to them. They are offered in several languages; if the versions differ, the French version prevails.
+These terms apply to the Pointine app, published by Richard Savoie (NEQ 2265930588, Quebec, Canada). By using Pointine, you agree to them. They are offered in several languages; if the versions differ, the French version prevails.
 
 ## 1. Your licence
 We grant you a personal, non-exclusive, non-transferable licence to use Pointine on the devices you own or control, for your own non-commercial use.

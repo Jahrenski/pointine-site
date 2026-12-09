@@ -7,10 +7,10 @@ permalink: /it/terms/
 ---
 # Condizioni d'uso
 
-Ultimo aggiornamento: 6 dicembre 2026
+Ultimo aggiornamento: 8 dicembre 2026
 {: .updated}
 
-Queste condizioni si applicano all'app Pointine, pubblicata da Studio Quantum Eraser (NEQ 2265930588, Québec, Canada). Usando Pointine, le accetti. Sono disponibili in più lingue; in caso di discrepanze prevale la versione francese.
+Queste condizioni si applicano all'app Pointine, pubblicata da Richard Savoie (NEQ 2265930588, Québec, Canada). Usando Pointine, le accetti. Sono disponibili in più lingue; in caso di discrepanze prevale la versione francese.
 
 ## 1. La tua licenza
 Ti concediamo una licenza personale, non esclusiva e non trasferibile per usare Pointine sui dispositivi che possiedi o controlli, per uso personale e non commerciale.

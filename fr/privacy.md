@@ -7,14 +7,14 @@ permalink: /fr/privacy/
 ---
 # Politique de confidentialité
 
-Dernière mise à jour : 6 décembre 2026
+Dernière mise à jour : 8 décembre 2026
 {: .updated}
 
 **En bref :** Pointine fonctionne sur votre appareil. Vos grilles, votre progression, vos photos et vos notes restent sur votre téléphone ou votre tablette. Pas de compte, pas de publicité, pas de statistiques d'utilisation, pas de pistage. Nous ne vendons ni ne communiquons aucun renseignement personnel.
 {: .summary}
 
 ## 1. Qui sommes-nous
-Pointine est publiée par Studio Quantum Eraser (NEQ 2265930588), une entreprise indépendante établie au Québec, Canada (« nous »). La personne responsable de la protection des renseignements personnels chez Studio Quantum Eraser peut être jointe à [privacy@thequantumeraser.com](mailto:privacy@thequantumeraser.com).
+Pointine est publiée par Richard Savoie (NEQ 2265930588), un développeur indépendant établi au Québec, Canada (« nous »). La personne responsable de la protection des renseignements personnels peut être jointe à [privacy@thequantumeraser.com](mailto:privacy@thequantumeraser.com).
 
 ## 2. Ce qui reste sur votre appareil
 Tout ce que vous créez ou importez dans Pointine est conservé uniquement dans l'espace de stockage privé de l'application, sur votre appareil :
@@ -70,5 +70,5 @@ Ce site n'utilise ni témoins (cookies) ni outil de statistiques. Il est héberg
 Si nous modifions cette politique, nous mettrons à jour cette page et sa date. Si le changement est important, nous vous en informerons aussi dans l'application.
 
 ## 15. Nous joindre
-Studio Quantum Eraser (NEQ 2265930588) — Québec, Canada<br>
+Richard Savoie (NEQ 2265930588) — Québec, Canada<br>
 [privacy@thequantumeraser.com](mailto:privacy@thequantumeraser.com)
