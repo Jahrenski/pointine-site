@@ -64,7 +64,7 @@ Puoi anche presentare un reclamo a un'autorità per la protezione dei dati: la C
 I dati dell'app sono protetti dall'isolamento delle app di Android. Conserva i file di backup in un luogo sicuro e usa un blocco schermo sul dispositivo.
 
 ## 13. Questo sito
-Questo sito non usa cookie né strumenti di analisi. È ospitato su GitHub Pages e distribuito tramite la rete di Cloudflare. Entrambi possono registrare l'indirizzo IP dei visitatori per motivi di sicurezza, secondo le rispettive informative sulla privacy.
+Questo sito non usa cookie né strumenti di analisi. È ospitato su GitHub Pages, che può registrare l'indirizzo IP dei visitatori per motivi di sicurezza, secondo la propria informativa sulla privacy.
 
 ## 14. Modifiche
 Se modifichiamo questa informativa, aggiorneremo questa pagina e la sua data. Se la modifica è importante, ti avviseremo anche nell'app.

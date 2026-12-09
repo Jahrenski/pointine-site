@@ -64,7 +64,7 @@ Du kannst dich außerdem bei einer Datenschutzbehörde beschweren: bei der Commi
 Die Daten der App sind durch die App-Isolierung (Sandbox) von Android geschützt. Bewahre deine Sicherungsdateien an einem sicheren Ort auf und verwende eine Displaysperre auf deinem Gerät.
 
 ## 13. Diese Website
-Diese Website verwendet keine Cookies und keine Analyse-Tools. Sie wird von GitHub Pages gehostet und über das Netzwerk von Cloudflare ausgeliefert. Beide können die IP-Adressen von Besuchern aus Sicherheitsgründen protokollieren, gemäß ihren eigenen Datenschutzerklärungen.
+Diese Website verwendet keine Cookies und keine Analyse-Tools. Sie wird von GitHub Pages gehostet, das die IP-Adressen von Besuchern aus Sicherheitsgründen protokollieren kann, gemäß seiner eigenen Datenschutzerklärung.
 
 ## 14. Änderungen
 Wenn wir diese Erklärung ändern, aktualisieren wir diese Seite und ihr Datum. Bei wesentlichen Änderungen informieren wir dich zusätzlich in der App.
